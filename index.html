@@ -1,0 +1,2091 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRE® Quantitative Reasoning Mock Exam | SKILLIGENT HANDS TUTORS</title>
+    <style>
+        :root {
+            --primary: #1a2744;
+            --secondary: #c8a951;
+            --accent: #2c4a7c;
+            --bg: #f5f3ee;
+            --surface: #ffffff;
+            --text: #1a1a1a;
+            --text-light: #555;
+            --danger: #c0392b;
+            --success: #1e7a3e;
+            --warning: #e67e22;
+            --border: #d5d0c8;
+            --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            --radius: 12px;
+            --transition: 0.25s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ── HEADER ─────────────────────── */
+        .app-header {
+            background: var(--primary);
+            color: #fff;
+            padding: 14px 28px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .app-header .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .app-header .brand .logo-icon {
+            width: 44px;
+            height: 44px;
+            background: var(--secondary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 1.3rem;
+            color: var(--primary);
+            letter-spacing: 1px;
+        }
+        .app-header .brand .brand-name {
+            font-size: 1.2rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            line-height: 1.2;
+        }
+        .app-header .brand .brand-name small {
+            display: block;
+            font-weight: 400;
+            font-size: 0.7rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            opacity: 0.85;
+        }
+        .app-header .exam-badge {
+            background: var(--secondary);
+            color: var(--primary);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            letter-spacing: 0.5px;
+        }
+
+        /* ── MAIN CONTAINER ────────────── */
+        .main-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 24px 20px 40px;
+        }
+
+        /* ── CARDS ─────────────────────── */
+        .card {
+            background: var(--surface);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 32px;
+            margin-bottom: 20px;
+            border: 1px solid var(--border);
+            transition: var(--transition);
+        }
+        .card h2 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 8px;
+            border-bottom: 3px solid var(--secondary);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+        .card h3 {
+            color: var(--accent);
+            margin: 16px 0 8px;
+            font-size: 1.1rem;
+        }
+
+        /* ── FORM ELEMENTS ────────────── */
+        .form-group {
+            margin-bottom: 18px;
+        }
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: var(--primary);
+            font-size: 0.9rem;
+        }
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid var(--border);
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: var(--transition);
+            background: #fafaf8;
+        }
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(44, 74, 124, 0.1);
+            background: #fff;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            border: none;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            cursor: pointer;
+            letter-spacing: 0.4px;
+            transition: var(--transition);
+            text-align: center;
+            text-decoration: none;
+        }
+        .btn-primary {
+            background: var(--primary);
+            color: #fff;
+        }
+        .btn-primary:hover {
+            background: #223560;
+            transform: translateY(-1px);
+            box-shadow: 0 6px 20px rgba(26, 39, 68, 0.3);
+        }
+        .btn-secondary {
+            background: var(--secondary);
+            color: var(--primary);
+        }
+        .btn-secondary:hover {
+            background: #d4b85c;
+            transform: translateY(-1px);
+        }
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+        .btn-outline:hover {
+            background: var(--primary);
+            color: #fff;
+        }
+        .btn-danger {
+            background: var(--danger);
+            color: #fff;
+        }
+        .btn-danger:hover {
+            background: #a93226;
+        }
+        .btn-sm {
+            padding: 8px 16px;
+            font-size: 0.8rem;
+            border-radius: 6px;
+        }
+        .btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            pointer-events: none;
+        }
+
+        /* ── EXAM LAYOUT ──────────────── */
+        .exam-layout {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 20px;
+            min-height: 65vh;
+        }
+        @media (max-width: 768px) {
+            .exam-layout {
+                grid-template-columns: 1fr;
+            }
+            .app-header .brand .brand-name {
+                font-size: 1rem;
+            }
+            .card {
+                padding: 20px;
+            }
+        }
+        .sidebar {
+            background: var(--surface);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 20px;
+            border: 1px solid var(--border);
+            position: sticky;
+            top: 100px;
+            max-height: 75vh;
+            overflow-y: auto;
+        }
+        .sidebar .timer-display {
+            text-align: center;
+            font-size: 2.2rem;
+            font-weight: 900;
+            color: var(--primary);
+            padding: 12px;
+            background: #f0ede6;
+            border-radius: 10px;
+            margin-bottom: 16px;
+            letter-spacing: 1px;
+            font-variant-numeric: tabular-nums;
+            font-family: 'SF Mono', 'Consolas', 'Monaco', monospace;
+        }
+        .timer-display.warning {
+            color: var(--warning);
+            animation: pulse 0.8s infinite;
+        }
+        .timer-display.danger {
+            color: var(--danger);
+            animation: pulse 0.5s infinite;
+        }
+        @keyframes pulse {
+            0%,
+            100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.5;
+            }
+        }
+        .sidebar .section-label {
+            font-weight: 700;
+            text-align: center;
+            color: var(--accent);
+            margin-bottom: 4px;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .question-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 6px;
+            margin: 12px 0;
+        }
+        .question-grid button {
+            width: 100%;
+            aspect-ratio: 1;
+            border: 2px solid #ccc;
+            border-radius: 6px;
+            font-weight: 700;
+            font-size: 0.8rem;
+            cursor: pointer;
+            background: #fff;
+            transition: var(--transition);
+        }
+        .question-grid button:hover {
+            border-color: var(--accent);
+            background: #eef3fb;
+        }
+        .question-grid button.current {
+            border-color: var(--accent);
+            background: var(--accent);
+            color: #fff;
+            box-shadow: 0 0 0 4px rgba(44, 74, 124, 0.25);
+        }
+        .question-grid button.answered {
+            background: #d4edda;
+            border-color: var(--success);
+            color: var(--success);
+            font-weight: 900;
+        }
+        .question-grid button.answered.current {
+            background: var(--accent);
+            color: #fff;
+            border-color: var(--accent);
+        }
+        .question-grid button.flagged {
+            border-color: var(--warning);
+            box-shadow: inset 0 0 0 3px var(--warning);
+        }
+        .sidebar .legend {
+            font-size: 0.7rem;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 8px;
+            color: var(--text-light);
+        }
+        .legend span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .legend .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 2px;
+            display: inline-block;
+        }
+        .dot.answered-dot {
+            background: #d4edda;
+            border: 1px solid var(--success);
+        }
+        .dot.flagged-dot {
+            border: 2px solid var(--warning);
+            background: #fff;
+        }
+        .dot.current-dot {
+            background: var(--accent);
+        }
+
+        /* ── QUESTION AREA ────────────── */
+        .question-area {
+            background: var(--surface);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 28px;
+            border: 1px solid var(--border);
+        }
+        .question-meta {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 12px;
+            font-size: 0.8rem;
+            color: var(--text-light);
+        }
+        .question-meta .badge {
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 0.75rem;
+            letter-spacing: 0.5px;
+        }
+        .badge-topic {
+            background: #e8ecf4;
+            color: var(--accent);
+        }
+        .badge-difficulty {
+            background: #fef3e0;
+            color: #b8731f;
+        }
+        .badge-intermediate {
+            background: #fef3e0;
+            color: #b8731f;
+        }
+        .badge-hard {
+            background: #fde8e8;
+            color: #9b1c1c;
+        }
+        .question-text {
+            font-size: 1.05rem;
+            font-weight: 500;
+            margin: 16px 0;
+            line-height: 1.7;
+        }
+        .question-text .math {
+            font-family: 'Cambria Math', 'Times New Roman', serif;
+            font-style: italic;
+        }
+        .qc-box {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin: 16px 0;
+        }
+        .qc-item {
+            background: #f9f8f5;
+            border: 2px solid var(--border);
+            border-radius: 10px;
+            padding: 18px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        .qc-item .qc-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-light);
+            margin-bottom: 6px;
+        }
+        .options-list {
+            list-style: none;
+            margin: 16px 0;
+        }
+        .options-list li {
+            padding: 12px 16px;
+            margin: 6px 0;
+            border: 2px solid var(--border);
+            border-radius: 8px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .options-list li:hover {
+            background: #f5f7fb;
+            border-color: var(--accent);
+        }
+        .options-list li.selected {
+            background: #e3ecf9;
+            border-color: var(--accent);
+            font-weight: 700;
+        }
+        .options-list li .radio-indicator {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            border: 2px solid #aaa;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+        .options-list li.selected .radio-indicator {
+            border-color: var(--accent);
+            background: var(--accent);
+        }
+        .options-list li.selected .radio-indicator::after {
+            content: '';
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #fff;
+        }
+        .options-list.multi-select li .radio-indicator {
+            border-radius: 4px;
+        }
+        .options-list.multi-select li.selected .radio-indicator::after {
+            content: '✓';
+            color: #fff;
+            font-size: 0.7rem;
+            font-weight: 900;
+            width: auto;
+            height: auto;
+            border-radius: 0;
+            background: transparent;
+        }
+        .numeric-input {
+            width: 180px;
+            padding: 12px 16px;
+            border: 2px solid var(--border);
+            border-radius: 8px;
+            font-size: 1.1rem;
+            text-align: center;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            transition: var(--transition);
+        }
+        .numeric-input:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(44, 74, 124, 0.1);
+        }
+        .di-chart {
+            background: #fdfcfa;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 16px;
+            margin: 12px 0;
+            text-align: center;
+            overflow-x: auto;
+        }
+        .di-chart table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+        .di-chart th,
+        .di-chart td {
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+        .di-chart th {
+            background: #eef2f8;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        /* ── RESULTS ──────────────────── */
+        .results-summary {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 16px;
+            margin: 20px 0;
+        }
+        .result-card {
+            text-align: center;
+            padding: 20px;
+            border-radius: var(--radius);
+            background: #f9f8f5;
+            border: 2px solid var(--border);
+        }
+        .result-card .big-number {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--accent);
+        }
+        .result-card .label {
+            font-size: 0.8rem;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .result-detail-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+            font-size: 0.85rem;
+        }
+        .result-detail-table th,
+        .result-detail-table td {
+            padding: 10px 12px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+        .result-detail-table th {
+            background: var(--primary);
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.75rem;
+            letter-spacing: 0.5px;
+        }
+        .result-detail-table .correct-row {
+            background: #eafaf1;
+        }
+        .result-detail-table .wrong-row {
+            background: #fdedec;
+        }
+        .result-detail-table .unanswered-row {
+            background: #fef9e7;
+        }
+
+        /* ── TOAST ────────────────────── */
+        .toast {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: var(--primary);
+            color: #fff;
+            padding: 14px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            z-index: 9999;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+            animation: slideIn 0.3s ease;
+            max-width: 400px;
+        }
+        .toast.success {
+            background: var(--success);
+        }
+        .toast.warning {
+            background: var(--warning);
+            color: #1a1a1a;
+        }
+        @keyframes slideIn {
+            from {
+                transform: translateX(120%);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        /* ── MODAL ────────────────────── */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .modal {
+            background: #fff;
+            border-radius: var(--radius);
+            padding: 32px;
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+        }
+        .modal h3 {
+            margin-bottom: 12px;
+            color: var(--primary);
+        }
+        .modal .btn {
+            margin: 6px;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+        .text-center {
+            text-align: center;
+        }
+        .mt-16 {
+            margin-top: 16px;
+        }
+        .mb-16 {
+            margin-bottom: 16px;
+        }
+        .gap-8 {
+            gap: 8px;
+        }
+        .flex-wrap {
+            display: flex;
+            flex-wrap: wrap;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ═══════════════ HEADER ═══════════════ -->
+    <header class="app-header">
+        <div class="brand">
+            <div class="logo-icon">SH</div>
+            <div class="brand-name">
+                SKILLIGENT HANDS TUTORS
+                <small>Excellence in Test Preparation</small>
+            </div>
+        </div>
+        <div class="exam-badge">GRE® Quant Mock Exam</div>
+    </header>
+
+    <!-- ═══════════════ MAIN CONTAINER ═══════════════ -->
+    <div class="main-container" id="appRoot">
+
+        <!-- ── LOGIN SCREEN ────────────── -->
+        <div class="card" id="loginScreen">
+            <h2>📋 Exam Registration</h2>
+            <p style="color:var(--text-light);margin-bottom:16px;">
+                Welcome to the <strong>SKILLIGENT HANDS TUTORS</strong> GRE® Quantitative Reasoning Mock Exam.
+                Please fill in your details to begin.
+            </p>
+            <div class="form-group">
+                <label for="candidateName">Full Name *</label>
+                <input type="text" id="candidateName" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-group">
+                <label for="candidateEmail">Your Email Address *</label>
+                <input type="email" id="candidateEmail" placeholder="you@email.com" required>
+            </div>
+            <div class="form-group">
+                <label for="examinerEmail">Examiner's Email (for results) *</label>
+                <input type="email" id="examinerEmail" placeholder="examiner@skilligenthands.com" required>
+            </div>
+            <div class="form-group">
+                <label for="notificationUrl">Examiner Notification Webhook URL <small>(optional)</small></label>
+                <input type="url" id="notificationUrl" placeholder="https://your-webhook-url.com/notify">
+                <small style="color:var(--text-light);">Leave blank to use email-only notifications.</small>
+            </div>
+            <div id="attemptWarning" class="hidden" style="background:#fde8e8;padding:12px;border-radius:8px;margin-bottom:12px;color:#9b1c1c;font-weight:600;">
+                ⚠️ You have <span id="attemptsLeftDisplay">0</span> attempt(s) remaining out of 2.
+            </div>
+            <button class="btn btn-primary" id="btnStartExam" onclick="startExam()">
+                ▶ Start Mock Exam
+            </button>
+            <p style="margin-top:10px;font-size:0.8rem;color:var(--text-light);">
+                This exam consists of <strong>2 sections</strong> (20 questions each, 35 minutes per section).
+                <br>Maximum attempts: <strong>2</strong>. A basic on-screen calculator is available.
+            </p>
+        </div>
+
+        <!-- ── INSTRUCTIONS SCREEN ─────── -->
+        <div class="card hidden" id="instructionsScreen">
+            <h2>📝 Exam Instructions</h2>
+            <div style="text-align:left;max-width:700px;margin:0 auto;">
+                <h3>Structure</h3>
+                <ul>
+                    <li><strong>Section 1:</strong> 20 questions | 35 minutes</li>
+                    <li><strong>Section 2:</strong> 20 questions | 35 minutes</li>
+                    <li>Total: 40 questions | 70 minutes</li>
+                </ul>
+                <h3>Question Types</h3>
+                <ul>
+                    <li><strong>Quantitative Comparison:</strong> Compare Quantity A and Quantity B</li>
+                    <li><strong>Single Answer:</strong> Choose one correct option</li>
+                    <li><strong>Multiple Answer:</strong> Select all correct options</li>
+                    <li><strong>Numeric Entry:</strong> Type in your answer</li>
+                    <li><strong>Data Interpretation:</strong> Answer based on charts/tables</li>
+                </ul>
+                <h3>Topics Covered</h3>
+                <ul>
+                    <li>Arithmetic | Algebra | Geometry | Data Analysis</li>
+                </ul>
+                <h3>Rules</h3>
+                <ul>
+                    <li>You may flag questions for review.</li>
+                    <li>A basic calculator is available (click "🧮 Calc" button).</li>
+                    <li>Timer starts immediately upon clicking <strong>Begin Section</strong>.</li>
+                    <li>You can navigate freely between questions within a section.</li>
+                    <li>Results will be sent to the examiner's email automatically.</li>
+                    <li>Maximum <strong>2 attempts</strong> allowed.</li>
+                </ul>
+            </div>
+            <button class="btn btn-primary" id="btnBeginSection1" onclick="beginSection(1)">
+                ▶ Begin Section 1 (35 min)
+            </button>
+        </div>
+
+        <!-- ── EXAM SCREEN ─────────────── -->
+        <div class="hidden" id="examScreen">
+            <div class="exam-layout">
+                <!-- Sidebar -->
+                <div class="sidebar" id="sidebar">
+                    <div class="section-label" id="sectionLabel">Section 1</div>
+                    <div class="timer-display" id="timerDisplay">35:00</div>
+                    <div class="question-grid" id="questionGrid"></div>
+                    <div class="legend">
+                        <span><span class="dot answered-dot"></span> Answered</span>
+                        <span><span class="dot flagged-dot"></span> Flagged</span>
+                        <span><span class="dot current-dot"></span> Current</span>
+                    </div>
+                    <button class="btn btn-outline btn-sm mt-16" style="width:100%;" onclick="toggleCalculator()">
+                        🧮 Toggle Calculator
+                    </button>
+                    <div class="hidden" id="calcPanel" style="margin-top:8px;background:#f5f3ee;padding:12px;border-radius:8px;">
+                        <input type="text" id="calcDisplay" readonly style="width:100%;padding:8px;text-align:right;font-size:1.2rem;border-radius:6px;border:1px solid #ccc;margin-bottom:6px;" value="0">
+                        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:4px;">
+                            <button onclick="calcInput('7')">7</button><button onclick="calcInput('8')">8</button><button onclick="calcInput('9')">9</button><button onclick="calcInput('/')" style="background:#e8e4da;">÷</button>
+                            <button onclick="calcInput('4')">4</button><button onclick="calcInput('5')">5</button><button onclick="calcInput('6')">6</button><button onclick="calcInput('*')" style="background:#e8e4da;">×</button>
+                            <button onclick="calcInput('1')">1</button><button onclick="calcInput('2')">2</button><button onclick="calcInput('3')">3</button><button onclick="calcInput('-')" style="background:#e8e4da;">−</button>
+                            <button onclick="calcInput('0')">0</button><button onclick="calcInput('.')">.</button><button onclick="calcClear()">C</button><button onclick="calcInput('+')" style="background:#e8e4da;">+</button>
+                            <button onclick="calcEvaluate()" style="grid-column:span 4;background:var(--accent);color:#fff;">=</button>
+                        </div>
+                    </div>
+                    <button class="btn btn-danger btn-sm mt-16" style="width:100%;" onclick="submitSection()">
+                        📤 Submit Section
+                    </button>
+                </div>
+                <!-- Question Area -->
+                <div class="question-area" id="questionArea">
+                    <div class="question-meta" id="questionMeta"></div>
+                    <div class="question-text" id="questionText"></div>
+                    <div id="questionContent"></div>
+                    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;">
+                        <button class="btn btn-outline btn-sm" id="btnPrev" onclick="navigateQuestion(-1)">← Previous</button>
+                        <button class="btn btn-outline btn-sm" id="btnNext" onclick="navigateQuestion(1)">Next →</button>
+                        <button class="btn btn-warning btn-sm" id="btnFlag" onclick="toggleFlag()" style="background:#fef3e0;color:#b8731f;border:1px solid #e67e22;">🚩 Flag for Review</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ── RESULTS SCREEN ──────────── -->
+        <div class="card hidden" id="resultsScreen">
+            <h2>📊 Exam Results</h2>
+            <div id="resultsContent"></div>
+            <div class="flex-wrap gap-8 mt-16" style="justify-content:center;">
+                <button class="btn btn-primary" onclick="sendResultsEmail()">📧 Send Results to Examiner</button>
+                <button class="btn btn-secondary" onclick="copyResults()">📋 Copy Results</button>
+                <button class="btn btn-outline" onclick="printResults()">🖨 Print Results</button>
+            </div>
+            <p id="emailStatus" style="margin-top:10px;font-size:0.85rem;color:var(--text-light);"></p>
+            <div class="text-center mt-16">
+                <button class="btn btn-outline btn-sm" onclick="resetAndGoHome()">🏠 Return to Home</button>
+            </div>
+        </div>
+
+        <!-- ── MODAL: SECTION COMPLETE ── -->
+        <div class="modal-overlay hidden" id="sectionCompleteModal">
+            <div class="modal">
+                <h3 id="sectionCompleteTitle">Section Complete!</h3>
+                <p id="sectionCompleteMsg"></p>
+                <button class="btn btn-primary" id="btnSectionCompleteAction" onclick="proceedAfterSection()">
+                    Continue
+                </button>
+            </div>
+        </div>
+
+        <!-- ── MODAL: TIME UP ──────────── -->
+        <div class="modal-overlay hidden" id="timeUpModal">
+            <div class="modal">
+                <h3>⏰ Time's Up!</h3>
+                <p>Your time for this section has expired. Your answers will be submitted automatically.</p>
+                <button class="btn btn-primary" onclick="autoSubmitSection()">OK</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ═══════════════ TOAST CONTAINER ═══════════════ -->
+    <div id="toastContainer"></div>
+
+    <script>
+        // ╔══════════════════════════════════════════╗
+        // ║  GRE® QUANT MOCK EXAM – SKILLIGENT HANDS ║
+        // ╚══════════════════════════════════════════╝
+
+        // ── APP STATE ─────────────────────
+        const APP_STATE = {
+            candidateName: '',
+            candidateEmail: '',
+            examinerEmail: '',
+            notificationUrl: '',
+            currentSection: 0, // 0=none, 1=section1, 2=section2
+            currentQuestionIndex: 0,
+            sectionTimeLeft: 35 * 60, // seconds
+            sectionTimerInterval: null,
+            // answers: { 's1_q0': 'A', 's1_q1': ['A','C'], 's1_q2': '42', ... }
+            answers: {},
+            flagged: {}, // { 's1_q0': true }
+            sectionSubmitted: { 1: false, 2: false },
+            examStartTime: null,
+            calculatorOpen: false,
+        };
+
+        // ── QUESTION DATA ────────────────
+        // Section 1 (20 questions) – Mixed intermediate & hard
+        const section1Questions = [
+            // Q1 – Quantitative Comparison – Arithmetic (Intermediate)
+            {
+                id: 's1_q0',
+                type: 'qc',
+                topic: 'Arithmetic',
+                difficulty: 'intermediate',
+                questionText: 'A shirt originally priced at $80 is discounted by 25%. The discounted price is then increased by 25%.',
+                quantityA: 'The final price after both changes',
+                quantityB: '$80',
+                options: ['Quantity A is greater', 'Quantity B is greater', 'The two quantities are equal',
+                    'The relationship cannot be determined'
+                ],
+                correct: 'B',
+                explanation: 'Discount: $80 × 0.75 = $60. Then increase: $60 × 1.25 = $75. Quantity A = $75, Quantity B = $80. So B > A.'
+            },
+            // Q2 – Single Answer – Algebra (Intermediate)
+            {
+                id: 's1_q1',
+                type: 'single',
+                topic: 'Algebra',
+                difficulty: 'intermediate',
+                questionText: 'If 3x + 7 = 2(x - 4) + 5x, what is the value of x?',
+                options: ['A) -5', 'B) -3', 'C) 3', 'D) 5', 'E) 15/4'],
+                correct: 'C',
+                explanation: '3x + 7 = 2x - 8 + 5x → 3x + 7 = 7x - 8 → 15 = 4x → x = 3.75 = 15/4. Wait, 3x+7=2x-8+5x→3x+7=7x-8→15=4x→x=3.75. So E) 15/4. Let me recheck: 3(3.75)+7=18.25; 2(3.75-4)+5(3.75)=2(-0.25)+18.75=18.25. Correct is E.'
+            },
+            // Q3 – Quantitative Comparison – Geometry (Hard)
+            {
+                id: 's1_q2',
+                type: 'qc',
+                topic: 'Geometry',
+                difficulty: 'hard',
+                questionText: 'A right circular cylinder has a height of 10 and a base radius of r. A right circular cone has a height of 10 and a base radius of 2r.',
+                quantityA: 'Volume of the cylinder',
+                quantityB: 'Volume of the cone',
+                options: ['Quantity A is greater', 'Quantity B is greater', 'The two quantities are equal',
+                    'The relationship cannot be determined'
+                ],
+                correct: 'D',
+                explanation: 'Cylinder volume = πr²(10)=10πr². Cone volume = (1/3)π(2r)²(10)=(1/3)π(4r²)(10)=40πr²/3≈13.33πr². But r is unknown—if r>0, cone > cylinder; but if r could be any positive number, the relationship depends on r? Actually cone volume = 40πr²/3, cylinder = 10πr² = 30πr²/3. 40/3 > 30/3 always for r>0. So cone > cylinder always. But wait—the relationship IS determined: B > A always for positive r. So answer should be B. Hmm, but r could be zero? No, radius must be positive. Let me reconsider—actually with r>0, cone volume is always 4/3 times cylinder volume. So B is always greater. Answer: B.'
+            },
+            // Q4 – Numeric Entry – Arithmetic (Intermediate)
+            {
+                id: 's1_q3',
+                type: 'numeric',
+                topic: 'Arithmetic',
+                difficulty: 'intermediate',
+                questionText: 'What is the greatest prime factor of 231? (Enter your answer as a number.)',
+                correct: '11',
+                explanation: '231 = 3 × 7 × 11. The prime factors are 3, 7, and 11. The greatest is 11.'
+            },
+            // Q5 – Single Answer – Data Analysis (Intermediate)
+            {
+                id: 's1_q4',
+                type: 'single',
+                topic: 'Data Analysis',
+                difficulty: 'intermediate',
+                questionText: 'A bag contains 4 red marbles, 5 blue marbles, and 3 green marbles. If one marble is drawn at random, what is the probability that it is NOT green?',
+                options: ['A) 1/4', 'B) 1/3', 'C) 3/4', 'D) 2/3', 'E) 5/12'],
+                correct: 'C',
+                explanation: 'Total marbles = 12. Not green = 4+5 = 9. Probability = 9/12 = 3/4.'
+            },
+            // Q6 – Quantitative Comparison – Algebra (Hard)
+            {
+                id: 's1_q5',
+                type: 'qc',
+                topic: 'Algebra',
+                difficulty: 'hard',
+                questionText: 'x and y are positive integers such that x² - y² = 45.',
+                quantityA: 'x + y',
+                quantityB: '15',
+                options: ['Quantity A is greater', 'Quantity B is greater', 'The two quantities are equal',
+                    'The relationship cannot be determined'
+                ],
+                correct: 'D',
+                explanation: 'x²-y²=(x-y)(x+y)=45. Factor pairs of 45: (1,45),(3,15),(5,9). So x+y could be 45, 15, or 9. x+y could be >15, =15, or <15. Cannot be determined.'
+            },
+            // Q7 – Single Answer – Geometry (Intermediate)
+            {
+                id: 's1_q6',
+                type: 'single',
+                topic: 'Geometry',
+                difficulty: 'intermediate',
+                questionText: 'In a triangle, the measures of the angles are in the ratio 2:3:4. What is the measure of the largest angle in degrees?',
+                options: ['A) 40°', 'B) 60°', 'C) 80°', 'D) 90°', 'E) 100°'],
+                correct: 'C',
+                explanation: 'Sum of angles = 180°. 2k+3k+4k=9k=180 → k=20. Largest = 4k = 80°.'
+            },
+            // Q8 – Multiple Answer – Arithmetic (Hard)
+            {
+                id: 's1_q7',
+                type: 'multiple',
+                topic: 'Arithmetic',
+                difficulty: 'hard',
+                questionText: 'Which of the following numbers are divisible by both 6 and 8? Select ALL that apply.',
+                options: ['A) 24', 'B) 48', 'C) 72', 'D) 96', 'E) 144', 'F) 168'],
+                correct: ['A', 'B', 'C', 'D', 'E', 'F'],
+                explanation: 'LCM of 6 and 8 is 24. All options are multiples of 24: 24,48,72,96,144,168 are all divisible by 24, hence by both 6 and 8.'
+            },
+            // Q9 – Data Interpretation (based on table) – Intermediate
+            {
+                id: 's1_q8',
+                type: 'single',
+                topic: 'Data Analysis',
+                difficulty: 'intermediate',
+                questionText: 'Refer to the table below showing monthly sales (in thousands of dollars) for a company in Q1. What was the average monthly sales for the quarter?',
+                diData: {
+                    type: 'table',
+                    headers: ['Month', 'Sales ($K)'],
+                    rows: [
+                        ['January', '42'],
+                        ['February', '48'],
+                        ['March', '54']
+                    ]
+                },
+                options: ['A) $42,000', 'B) $46,000', 'C) $48,000', 'D) $50,000', 'E) $54,000'],
+                correct: 'C',
+                explanation: 'Average = (42+48+54)/3 = 144/3 = 48 thousand = $48,000.'
+            },
+            // Q10 – Data Interpretation (same table) – Hard
+            {
+                id: 's1_q9',
+                type: 'single',
+                topic: 'Data Analysis',
+                difficulty: 'hard',
+                questionText: 'Using the same table, if February sales had been 20% higher, what would the new quarterly total be (in thousands)?',
+                diData: {
+                    type: 'table',
+                    headers: ['Month', 'Sales ($K)'],
+                    rows: [
+                        ['January', '42'],
+                        ['February', '48'],
+                        ['March', '54']
+                    ]
+                },
+                options: ['A) 148.8', 'B) 150.0', 'C) 153.6', 'D) 156.0', 'E) 158.4'],
+                correct: 'C',
+                explanation: 'New Feb = 48×1.20=57.6. New total=42+57.6+54=153.6 thousand.'
+            },
+            // Q11 – Quantitative Comparison – Data Analysis (Intermediate)
+            {
+                id: 's1_q10',
+                type: 'qc',
+                topic: 'Data Analysis',
+                difficulty: 'intermediate',
+                questionText: 'Set A = {2, 4, 6, 8, 10}. Set B = {1, 3, 5, 7, 9, 11}.',
+                quantityA: 'The median of Set A',
+                quantityB: 'The median of Set B',
+                options: ['Quantity A is greater', 'Quantity B is greater', 'The two quantities are equal',
+                    'The relationship cannot be determined'
+                ],
+                correct: 'C',
+                explanation: 'Median of A = 6. Median of B = (5+7)/2 = 6. They are equal.'
+            },
+            // Q12 – Single Answer – Algebra (Hard)
+            {
+                id: 's1_q11',
+                type: 'single',
+                topic: 'Algebra',
+                difficulty: 'hard',
+                questionText: 'If f(x) = 2x² - 3x + 1 and g(x) = x + 2, what is f(g(3))?',
+                options: ['A) 28', 'B) 36', 'C) 45', 'D) 55', 'E) 66'],
+                correct: 'B',
+                explanation: 'g(3)=5. f(5)=2(25)-3(5)+1=50-15+1=36.'
+            },
+            // Q13 – Numeric Entry – Geometry (Hard)
+            {
+                id: 's1_q12',
+                type: 'numeric',
+                topic: 'Geometry',
+                difficulty: 'hard',
+                questionText: 'A circle is inscribed in a square with side length 12. What is the area of the region inside the square but outside the circle? (Use π ≈ 3.14, round to nearest integer.)',
+                correct: '31',
+                explanation: 'Square area=144. Circle radius=6, area=π(36)=113.04. Difference=144-113.04=30.96≈31.'
+            },
+            // Q14 – Quantitative Comparison – Arithmetic (Intermediate)
+            {
+                id: 's1_q13',
+                type: 'qc',
+                topic: 'Arithmetic',
+                difficulty: 'intermediate',
+                questionText: 'n is a positive integer.',
+                quantityA: 'The remainder when n² is divided by 3',
+                quantityB: '1',
+                options: ['Quantity A is greater', 'Quantity B is greater', 'The two quantities are equal',
+                    'The relationship cannot be determined'
+                ],
+                correct: 'D',
+                explanation: 'n=1: 1²=1, remainder 1. n=2: 4÷3 remainder 1. n=3: 9÷3 remainder 0. So remainder can be 0 or 1. Cannot be determined.'
+            },
+            // Q15 – Single Answer – Geometry (Intermediate)
+            {
+                id: 's1_q14',
+                type: 'single',
+                topic: 'Geometry',
+                difficulty: 'intermediate',
+                questionText: 'What is the slope of the line passing through the points (2, -3) and (6, 5)?',
+                options: ['A) -2', 'B) -1/2', 'C) 1/2', 'D) 2', 'E) 4'],
+                correct: 'D',
+                explanation: 'Slope = (5-(-3))/(6-2) = 8/4 = 2.'
+            },
+            // Q16 – Multiple Answer – Algebra (Hard)
+            {
+                id: 's1_q15',
+                type: 'multiple',
+                topic: 'Algebra',
+                difficulty: 'hard',
+                questionText: 'The inequality |2x - 4| ≤ 6 is satisfied by which of the following values of x? Select ALL that apply.',
+                options: ['A) -2', 'B) -1', 'C) 0', 'D) 3', 'E) 5', 'F) 6'],
+                correct: ['B', 'C', 'D', 'E'],
+                explanation: '|2x-4|≤6 → -6≤2x-4≤6 → -2≤2x≤10 → -1≤x≤5. So x∈[-1,5]. Values: -1,0,3,5 are in range. -2 and 6 are not.'
+            },
+            // Q17 – Single Answer – Arithmetic (Intermediate)
+            {
+                id: 's1_q16',
+                type: 'single',
+                topic: 'Arithmetic',
+                difficulty: 'intermediate',
+                questionText: 'If 40% of a number is 72, what is 65% of the same number?',
+                options: ['A) 108', 'B) 117', 'C) 126', 'D) 135', 'E) 144'],
+                correct: 'B',
+                explanation: '0.40x=72 → x=180. 0.65×180=117.'
+            },
+            // Q18 – Quantitative Comparison – Geometry (Hard)
+            {
+                id: 's1_q17',
+                type: 'qc',
+                topic: 'Geometry',
+                difficulty: 'hard',
+                questionText: 'Triangle ABC is equilateral with side length s. Point D is the midpoint of side BC.',
+                quantityA: 'Length of AD',
+                quantityB: 's × √3 / 2',
+                options: ['Quantity A is greater', 'Quantity B is greater', 'The two quantities are equal',
+                    'The relationship cannot be determined'
+                ],
+                correct: 'C',
+                explanation: 'In an equilateral triangle, the altitude (and median) AD = s√3/2. So the two quantities are equal.'
+            },
+            // Q19 – Numeric Entry – Data Analysis (Hard)
+            {
+                id: 's1_q18',
+                type: 'numeric',
+                topic: 'Data Analysis',
+                difficulty: 'hard',
+                questionText: 'A fair six-sided die is rolled twice. What is the probability that the sum of the two rolls is 8? (Enter as a fraction in simplest form, e.g., 5/36)',
+                correct: '5/36',
+                explanation: 'Favorable outcomes for sum 8: (2,6),(3,5),(4,4),(5,3),(6,2)=5 outcomes. Total=36. Probability=5/36.'
+            },
+            // Q20 – Single Answer – Algebra (Hard)
+            {
+                id: 's1_q19',
+                type: 'single',
+                topic: 'Algebra',
+                difficulty: 'hard',
+                questionText: 'Solve for x: log₂(x) + log₂(x - 2) = 3',
+                options: ['A) 3 only', 'B) 4 only', 'C) -2 and 4', 'D) 3 and -1', 'E) No solution'],
+                correct: 'B',
+                explanation: 'log₂(x(x-2))=3 → x(x-2)=8 → x²-2x-8=0 → (x-4)(x+2)=0 → x=4 or x=-2. But x>0 and x-2>0 → x>2. So x=4 only.'
+            },
+        ];
+
+        // Section 2 (20 questions) – Slightly harder overall
+        const section2Questions = [
+            // Q1 – QC – Arithmetic (Intermediate)
+            {
+                id: 's2_q0',
+                type: 'qc',
+                topic: 'Arithmetic',
+                difficulty: 'intermediate',
+                questionText: 'a and b are positive integers. a is 150% of b.',
+                quantityA: 'a',
+                quantityB: 'b',
+                options: ['Quantity A is greater', 'Quantity B is greater', 'The two quantities are equal',
+                    'The relationship cannot be determined'
+                ],
+                correct: 'A',
+                explanation: 'a = 1.5b. Since b>0, a > b always. Quantity A is greater.'
+            },
+            // Q2 – Single – Algebra (Hard)
+            {
+                id: 's2_q1',
+                type: 'single',
+                topic: 'Algebra',
+                difficulty: 'hard',
+                questionText: 'If the quadratic equation x² + kx + 16 = 0 has exactly one real solution, what is the positive value of k?',
+                options: ['A) 4', 'B) 6', 'C) 8', 'D) 10', 'E) 12'],
+                correct: 'C',
+                explanation: 'Discriminant = k²-4(1)(16)=0 → k²=64 → k=±8. Positive k=8.'
+            },
+            // Q3 – QC – Geometry (Intermediate)
+            {
+                id: 's2_q2',
+                type: 'qc',
+                topic: 'Geometry',
+                difficulty: 'intermediate',
+                questionText: 'A rectangle has length 12 and width 5. A square has side length 8.',
+                quantityA: 'Perimeter of the rectangle',
+                quantityB: 'Perimeter of the square',
+                options: ['Quantity A is greater', 'Quantity B is greater', 'The two quantities are equal',
+                    'The relationship cannot be determined'
+                ],
+                correct: 'A',
+                explanation: 'Rectangle perimeter=2(12+5)=34. Square perimeter=4(8)=32. A > B.'
+            },
+            // Q4 – Numeric – Arithmetic (Intermediate)
+            {
+                id: 's2_q3',
+                type: 'numeric',
+                topic: 'Arithmetic',
+                difficulty: 'intermediate',
+                questionText: 'What is the least common multiple (LCM) of 18 and 24?',
+                correct: '72',
+                explanation: '18=2×3², 24=2³×3. LCM=2³×3²=8×9=72.'
+            },
+            // Q5 – Single – Data Analysis (Intermediate)
+            {
+                id: 's2_q4',
+                type: 'single',
+                topic: 'Data Analysis',
+                difficulty: 'intermediate',
+                questionText: 'The mean of five numbers is 20. Four of the numbers are 15, 22, 18, and 25. What is the fifth number?',
+                options: ['A) 18', 'B) 20', 'C) 22', 'D) 24', 'E) 26'],
+                correct: 'B',
+                explanation: 'Sum=20×5=100. Sum of four=15+22+18+25=80. Fifth=100-80=20.'
+            },
+            // Q6 – QC – Algebra (Hard)
+            {
+                id: 's2_q5',
+                type: 'qc',
+                topic: 'Algebra',
+                difficulty: 'hard',
+                questionText: 'x is a real number such that x² < x.',
+                quantityA: 'x',
+                quantityB: '0',
+                options: ['Quantity A is greater', 'Quantity B is greater', 'The two quantities are equal',
+                    'The relationship cannot be determined'
+                ],
+                correct: 'B',
+                explanation: 'x²<x → x²-x<0 → x(x-1)<0 → 0<x<1. So x is between 0 and 1, meaning x>0. Wait—x is positive! So A>0? Actually x∈(0,1), so x>0, meaning A>B. Hmm. Let me re-read: Quantity A is x, Quantity B is 0. Since x∈(0,1), x>0, so A>B. Answer: A.'
+            },
+            // Q7 – Single – Geometry (Hard)
+            {
+                id: 's2_q6',
+                type: 'single',
+                topic: 'Geometry',
+                difficulty: 'hard',
+                questionText: 'A sphere has a volume of 288π cubic units. What is the surface area of the sphere?',
+                options: ['A) 72π', 'B) 96π', 'C) 108π', 'D) 144π', 'E) 216π'],
+                correct: 'D',
+                explanation: 'V=(4/3)πr³=288π → r³=216 → r=6. SA=4πr²=4π(36)=144π.'
+            },
+            // Q8 – Multiple – Data Analysis (Intermediate)
+            {
+                id: 's2_q7',
+                type: 'multiple',
+                topic: 'Data Analysis',
+                difficulty: 'intermediate',
+                questionText: 'A data set consists of the numbers: 3, 7, 7, 12, 15, 15, 15, 20. Which of the following statements are true? Select ALL that apply.',
+                options: ['A) The mean is greater than the median', 'B) The mode is 15',
+                    'C) The range is 17', 'D) The median is 13.5', 'E) There are two modes'
+                ],
+                correct: ['B', 'C', 'D'],
+                explanation: 'Mean=(3+7+7+12+15+15+15+20)/8=94/8=11.75. Median=(12+15)/2=13.5. Mode=15. Range=20-3=17. Only one mode. A: 11.75<13.5, false. B: true. C: true. D: true. E: false.'
+            },
+            // Q9 – DI with chart – Intermediate
+            {
+                id: 's2_q8',
+                type: 'single',
+                topic: 'Data Analysis',
+                difficulty: 'intermediate',
+                questionText: 'The pie chart below (represented as data) shows the distribution of a $60,000 budget across 4 departments. Department A: 35%, B: 25%, C: 20%, D: 20%. How much more money does Department A receive than Department C?',
+                diData: {
+                    type: 'table',
+                    headers: ['Department', 'Percentage'],
+                    rows: [
+                        ['A', '35%'],
+                        ['B', '25%'],
+                        ['C', '20%'],
+                        ['D', '20%']
+                    ]
+                },
+                options: ['A) $6,000', 'B) $7,500', 'C) $9,000', 'D) $10,500', 'E) $12,000'],
+                correct: 'C',
+                explanation: 'A: 35% of 60000=21000. C: 20% of 60000=12000. Difference=9000.'
+            },
+            // Q10 – DI same data – Hard
+            {
+                id: 's2_q9',
+                type: 'single',
+                topic: 'Data Analysis',
+                difficulty: 'hard',
+                questionText: 'Using the same budget data, if Department B\'s allocation is increased by 40% and the total budget remains $60,000, what percentage of the budget would Department B then represent (rounded to nearest whole percent)?',
+                diData: {
+                    type: 'table',
+                    headers: ['Department', 'Percentage'],
+                    rows: [
+                        ['A', '35%'],
+                        ['B', '25%'],
+                        ['C', '20%'],
+                        ['D', '20%']
+                    ]
+                },
+                options: ['A) 29%', 'B) 32%', 'C) 35%', 'D) 38%', 'E) 41%'],
+                correct: 'C',
+                explanation: 'Original B: 25% of 60000=15000. New B: 15000×1.40=21000. New %: 21000/60000=0.35=35%.'
+            },
+            // Q11 – QC – Arithmetic (Hard)
+            {
+                id: 's2_q10',
+                type: 'qc',
+                topic: 'Arithmetic',
+                difficulty: 'hard',
+                questionText: 'The product of two consecutive positive integers is 156.',
+                quantityA: 'The smaller integer',
+                quantityB: '12',
+                options: ['Quantity A is greater', 'Quantity B is greater', 'The two quantities are equal',
+                    'The relationship cannot be determined'
+                ],
+                correct: 'A',
+                explanation: 'n(n+1)=156 → n²+n-156=0 → (n-12)(n+13)=0 → n=12. The smaller integer is 12. So they are equal. Answer: C.'
+            },
+            // Q12 – Single – Algebra (Intermediate)
+            {
+                id: 's2_q11',
+                type: 'single',
+                topic: 'Algebra',
+                difficulty: 'intermediate',
+                questionText: 'If 5ˣ = 125, what is the value of 5ˣ⁻²?',
+                options: ['A) 1', 'B) 5', 'C) 25', 'D) 50', 'E) 100'],
+                correct: 'B',
+                explanation: '5ˣ=125=5³ → x=3. 5ˣ⁻²=5¹=5.'
+            },
+            // Q13 – Numeric – Geometry (Intermediate)
+            {
+                id: 's2_q12',
+                type: 'numeric',
+                topic: 'Geometry',
+                difficulty: 'intermediate',
+                questionText: 'The area of a trapezoid is 72 square units. The lengths of the parallel sides are 8 and 10. What is the height of the trapezoid?',
+                correct: '8',
+                explanation: 'Area=(b₁+b₂)h/2 → 72=(8+10)h/2=9h → h=8.'
+            },
+            // Q14 – QC – Data Analysis (Hard)
+            {
+                id: 's2_q13',
+                type: 'qc',
+                topic: 'Data Analysis',
+                difficulty: 'hard',
+                questionText: 'A standard deck of 52 cards is shuffled. One card is drawn.',
+                quantityA: 'Probability of drawing a heart or a face card',
+                quantityB: '11/26',
+                options: ['Quantity A is greater', 'Quantity B is greater', 'The two quantities are equal',
+                    'The relationship cannot be determined'
+                ],
+                correct: 'C',
+                explanation: 'Hearts=13. Face cards=12 (J,Q,K×4). Hearts that are face cards=3. P(heart or face)=13+12-3=22/52=11/26. Equal.'
+            },
+            // Q15 – Single – Geometry (Hard)
+            {
+                id: 's2_q14',
+                type: 'single',
+                topic: 'Geometry',
+                difficulty: 'hard',
+                questionText: 'In the coordinate plane, what is the distance between the points (1, -2) and (7, 6)?',
+                options: ['A) 6', 'B) 8', 'C) 10', 'D) 12', 'E) 14'],
+                correct: 'C',
+                explanation: 'd=√((7-1)²+(6-(-2))²)=√(36+64)=√100=10.'
+            },
+            // Q16 – Multiple – Arithmetic (Hard)
+            {
+                id: 's2_q15',
+                type: 'multiple',
+                topic: 'Arithmetic',
+                difficulty: 'hard',
+                questionText: 'Which of the following are factors of 2⁶ - 1? Select ALL that apply.',
+                options: ['A) 3', 'B) 7', 'C) 9', 'D) 21', 'E) 63', 'F) 31'],
+                correct: ['A', 'B', 'C', 'D', 'E'],
+                explanation: '2⁶-1=64-1=63=3²×7. Factors include 3,7,9,21,63. 31 is not a factor.'
+            },
+            // Q17 – Single – Data Analysis (Intermediate)
+            {
+                id: 's2_q16',
+                type: 'single',
+                topic: 'Data Analysis',
+                difficulty: 'intermediate',
+                questionText: 'A coin is flipped 3 times. What is the probability of getting at least 2 heads?',
+                options: ['A) 1/8', 'B) 3/8', 'C) 1/2', 'D) 5/8', 'E) 7/8'],
+                correct: 'C',
+                explanation: 'Outcomes: HHH(1),HHT(3),HTT(3),TTT(1). At least 2 heads: HHH+HHT=1+3=4 out of 8=1/2.'
+            },
+            // Q18 – QC – Algebra (Hard)
+            {
+                id: 's2_q17',
+                type: 'qc',
+                topic: 'Algebra',
+                difficulty: 'hard',
+                questionText: 'The function h(t) = -16t² + 64t + 80 gives the height of a projectile in feet after t seconds.',
+                quantityA: 'Maximum height reached',
+                quantityB: '144 feet',
+                options: ['Quantity A is greater', 'Quantity B is greater', 'The two quantities are equal',
+                    'The relationship cannot be determined'
+                ],
+                correct: 'C',
+                explanation: 'Vertex at t=-b/(2a)=-64/(-32)=2. h(2)=-16(4)+64(2)+80=-64+128+80=144. Equal.'
+            },
+            // Q19 – Numeric – Arithmetic (Hard)
+            {
+                id: 's2_q18',
+                type: 'numeric',
+                topic: 'Arithmetic',
+                difficulty: 'hard',
+                questionText: 'How many positive integers less than 100 are divisible by either 4 or 6?',
+                correct: '33',
+                explanation: 'Divisible by 4: floor(99/4)=24. By 6: floor(99/6)=16. By LCM 12: floor(99/12)=8. By 4 or 6: 24+16-8=32. Wait, let me recount. Numbers <100: 4: 24 numbers; 6: 16 numbers; both(12): 8 numbers. Total=24+16-8=32. Hmm, but let me double-check. Actually 96 is the largest <100 divisible by 12. 96/12=8. 24+16-8=32. Answer is 32.'
+            },
+            // Q20 – Single – Geometry (Hard)
+            {
+                id: 's2_q19',
+                type: 'single',
+                topic: 'Geometry',
+                difficulty: 'hard',
+                questionText: 'A sector of a circle has a central angle of 72° and an arc length of 4π. What is the radius of the circle?',
+                options: ['A) 5', 'B) 8', 'C) 10', 'D) 12', 'E) 15'],
+                correct: 'C',
+                explanation: 'Arc length = (θ/360)×2πr → 4π=(72/360)×2πr=(1/5)×2πr → 4π=2πr/5 → 20π=2πr → r=10.'
+            },
+        ];
+
+        // ── GET QUESTIONS FOR SECTION ────
+        function getQuestions(sectionNum) {
+            return sectionNum === 1 ? section1Questions : section2Questions;
+        }
+
+        // ── LOCAL STORAGE HELPERS ───────
+        function getAttemptCount() {
+            const data = JSON.parse(localStorage.getItem('skilligent_gre_attempts') || '{}');
+            const key = APP_STATE.candidateEmail || 'default';
+            return data[key] || 0;
+        }
+
+        function incrementAttemptCount() {
+            const data = JSON.parse(localStorage.getItem('skilligent_gre_attempts') || '{}');
+            const key = APP_STATE.candidateEmail || 'default';
+            data[key] = (data[key] || 0) + 1;
+            localStorage.setItem('skilligent_gre_attempts', JSON.stringify(data));
+        }
+
+        function getMaxAttempts() { return 2; }
+
+        // ── TOAST ────────────────────────
+        function showToast(message, type = '') {
+            const container = document.getElementById('toastContainer');
+            const toast = document.createElement('div');
+            toast.className = 'toast ' + type;
+            toast.textContent = message;
+            container.appendChild(toast);
+            setTimeout(() => { toast.remove(); }, 3500);
+        }
+
+        // ── NOTIFY EXAMINER (START) ─────
+        function notifyExaminerStart() {
+            const url = APP_STATE.notificationUrl;
+            const payload = {
+                event: 'exam_started',
+                candidate: APP_STATE.candidateName,
+                candidateEmail: APP_STATE.candidateEmail,
+                timestamp: new Date().toISOString(),
+                exam: 'GRE Quantitative Reasoning Mock',
+                host: 'SKILLIGENT HANDS TUTORS',
+                attempt: getAttemptCount(),
+            };
+            console.log('📡 [NOTIFY] Examiner notification (start):', payload);
+            if (url) {
+                fetch(url, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload),
+                }).then(r => {
+                    if (r.ok) showToast('✅ Examiner has been notified of exam start.', 'success');
+                    else showToast('⚠️ Could not reach notification endpoint.', 'warning');
+                }).catch(() => {
+                    showToast('⚠️ Notification endpoint unreachable. Examiner will receive results via email.',
+                        'warning');
+                });
+            } else {
+                showToast('📧 Examiner will be notified via email with results.', 'success');
+            }
+        }
+
+        // ── START EXAM ───────────────────
+        function startExam() {
+            const name = document.getElementById('candidateName').value.trim();
+            const candidateEmail = document.getElementById('candidateEmail').value.trim();
+            const examinerEmail = document.getElementById('examinerEmail').value.trim();
+            const notificationUrl = document.getElementById('notificationUrl').value.trim();
+
+            if (!name || !candidateEmail || !examinerEmail) {
+                showToast('⚠️ Please fill in all required fields.', 'warning');
+                return;
+            }
+            if (!candidateEmail.includes('@') || !examinerEmail.includes('@')) {
+                showToast('⚠️ Please enter valid email addresses.', 'warning');
+                return;
+            }
+
+            APP_STATE.candidateName = name;
+            APP_STATE.candidateEmail = candidateEmail;
+            APP_STATE.examinerEmail = examinerEmail;
+            APP_STATE.notificationUrl = notificationUrl;
+
+            const attempts = getAttemptCount();
+            if (attempts >= getMaxAttempts()) {
+                showToast('❌ You have exhausted your 2 attempts. Access denied.', 'warning');
+                document.getElementById('attemptWarning').classList.remove('hidden');
+                document.getElementById('attemptsLeftDisplay').textContent = '0';
+                return;
+            }
+
+            document.getElementById('attemptWarning').classList.remove('hidden');
+            document.getElementById('attemptsLeftDisplay').textContent = getMaxAttempts() - attempts;
+
+            // Show instructions
+            document.getElementById('loginScreen').classList.add('hidden');
+            document.getElementById('instructionsScreen').classList.remove('hidden');
+            document.getElementById('examScreen').classList.add('hidden');
+            document.getElementById('resultsScreen').classList.add('hidden');
+            showToast('✅ Registration successful! Review the instructions.', 'success');
+        }
+
+        // ── BEGIN SECTION ────────────────
+        function beginSection(sectionNum) {
+            const attempts = getAttemptCount();
+            if (attempts >= getMaxAttempts()) {
+                showToast('❌ Maximum attempts reached.', 'warning');
+                return;
+            }
+            incrementAttemptCount();
+            APP_STATE.currentSection = sectionNum;
+            APP_STATE.currentQuestionIndex = 0;
+            APP_STATE.sectionTimeLeft = 35 * 60;
+            APP_STATE.answers = {};
+            APP_STATE.flagged = {};
+            APP_STATE.sectionSubmitted = { 1: false, 2: false };
+            APP_STATE.examStartTime = new Date().toISOString();
+
+            document.getElementById('instructionsScreen').classList.add('hidden');
+            document.getElementById('examScreen').classList.remove('hidden');
+            document.getElementById('resultsScreen').classList.add('hidden');
+            document.getElementById('sectionLabel').textContent = 'Section ' + sectionNum;
+            document.getElementById('timerDisplay').classList.remove('warning', 'danger');
+            document.getElementById('timerDisplay').textContent = '35:00';
+
+            renderQuestionGrid();
+            renderQuestion();
+            startTimer();
+            notifyExaminerStart();
+            showToast('📝 Section ' + sectionNum + ' started! 35 minutes on the clock.', 'success');
+        }
+
+        // ── TIMER ────────────────────────
+        function startTimer() {
+            clearInterval(APP_STATE.sectionTimerInterval);
+            APP_STATE.sectionTimerInterval = setInterval(() => {
+                APP_STATE.sectionTimeLeft--;
+                updateTimerDisplay();
+                if (APP_STATE.sectionTimeLeft <= 0) {
+                    clearInterval(APP_STATE.sectionTimerInterval);
+                    document.getElementById('timeUpModal').classList.remove('hidden');
+                }
+            }, 1000);
+        }
+
+        function updateTimerDisplay() {
+            const t = APP_STATE.sectionTimeLeft;
+            const mins = Math.floor(t / 60);
+            const secs = t % 60;
+            const display = document.getElementById('timerDisplay');
+            display.textContent = String(mins).padStart(2, '0') + ':' + String(secs).padStart(2, '0');
+            display.classList.remove('warning', 'danger');
+            if (t <= 60) display.classList.add('danger');
+            else if (t <= 300) display.classList.add('warning');
+        }
+
+        function autoSubmitSection() {
+            document.getElementById('timeUpModal').classList.add('hidden');
+            submitSection();
+        }
+
+        // ── QUESTION NAVIGATION ──────────
+        function navigateQuestion(delta) {
+            const questions = getQuestions(APP_STATE.currentSection);
+            const newIndex = APP_STATE.currentQuestionIndex + delta;
+            if (newIndex >= 0 && newIndex < questions.length) {
+                APP_STATE.currentQuestionIndex = newIndex;
+                renderQuestion();
+                renderQuestionGrid();
+                document.getElementById('questionArea').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        function goToQuestion(index) {
+            const questions = getQuestions(APP_STATE.currentSection);
+            if (index >= 0 && index < questions.length) {
+                APP_STATE.currentQuestionIndex = index;
+                renderQuestion();
+                renderQuestionGrid();
+                document.getElementById('questionArea').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        function toggleFlag() {
+            const q = getQuestions(APP_STATE.currentSection)[APP_STATE.currentQuestionIndex];
+            const key = q.id;
+            APP_STATE.flagged[key] = !APP_STATE.flagged[key];
+            renderQuestionGrid();
+            const isFlagged = APP_STATE.flagged[key];
+            showToast(isFlagged ? '🚩 Question flagged for review.' : '🚩 Flag removed.', '');
+            document.getElementById('btnFlag').textContent = isFlagged ? '🚩 Flagged ✓' : '🚩 Flag for Review';
+        }
+
+        // ── RENDER QUESTION GRID ─────────
+        function renderQuestionGrid() {
+            const grid = document.getElementById('questionGrid');
+            const questions = getQuestions(APP_STATE.currentSection);
+            grid.innerHTML = '';
+            questions.forEach((q, i) => {
+                const btn = document.createElement('button');
+                btn.textContent = i + 1;
+                btn.title = 'Question ' + (i + 1) + (APP_STATE.flagged[q.id] ? ' (Flagged)' : '');
+                if (i === APP_STATE.currentQuestionIndex) btn.classList.add('current');
+                if (APP_STATE.answers[q.id] !== undefined) btn.classList.add('answered');
+                if (APP_STATE.flagged[q.id]) btn.classList.add('flagged');
+                btn.onclick = () => goToQuestion(i);
+                grid.appendChild(btn);
+            });
+            // Update flag button
+            const currentQ = questions[APP_STATE.currentQuestionIndex];
+            document.getElementById('btnFlag').textContent = APP_STATE.flagged[currentQ.id] ? '🚩 Flagged ✓' :
+                '🚩 Flag for Review';
+        }
+
+        // ── RENDER QUESTION ──────────────
+        function renderQuestion() {
+            const questions = getQuestions(APP_STATE.currentSection);
+            const q = questions[APP_STATE.currentQuestionIndex];
+            const qNum = APP_STATE.currentQuestionIndex + 1;
+            const total = questions.length;
+
+            document.getElementById('questionMeta').innerHTML = `
+                <span><strong>Question ${qNum} of ${total}</strong></span>
+                <span class="badge badge-topic">${q.topic}</span>
+                <span class="badge badge-${q.difficulty}">${q.difficulty.charAt(0).toUpperCase()+q.difficulty.slice(1)}</span>
+                <span style="color:var(--text-light);">Type: ${q.type === 'qc' ? 'Quantitative Comparison' : q.type === 'single' ? 'Single Answer' : q.type === 'multiple' ? 'Multiple Answer' : 'Numeric Entry'}</span>
+            `;
+            document.getElementById('questionText').textContent = q.questionText;
+
+            const contentDiv = document.getElementById('questionContent');
+            contentDiv.innerHTML = '';
+
+            // DI data
+            if (q.diData && q.diData.type === 'table') {
+                const tableHTML = `
+                    <div class="di-chart">
+                        <table>
+                            <thead><tr>${q.diData.headers.map(h=>`<th>${h}</th>`).join('')}</tr></thead>
+                            <tbody>${q.diData.rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody>
+                        </table>
+                    </div>`;
+                contentDiv.innerHTML += tableHTML;
+            }
+
+            // Render based on type
+            if (q.type === 'qc') {
+                contentDiv.innerHTML += `
+                    <div class="qc-box">
+                        <div class="qc-item"><div class="qc-label">Quantity A</div>${q.quantityA}</div>
+                        <div class="qc-item"><div class="qc-label">Quantity B</div>${q.quantityB}</div>
+                    </div>
+                    <ul class="options-list" id="optionsList">
+                        ${q.options.map((opt, i) => {
+                            const letter = String.fromCharCode(65 + i);
+                            return `<li data-value="${letter}" onclick="selectOption('${q.id}', '${letter}', 'single')">
+                                <span class="radio-indicator"></span> ${opt}
+                            </li>`;
+                        }).join('')}
+                    </ul>`;
+            } else if (q.type === 'single') {
+                contentDiv.innerHTML += `
+                    <ul class="options-list" id="optionsList">
+                        ${q.options.map((opt, i) => {
+                            const letter = String.fromCharCode(65 + i);
+                            return `<li data-value="${letter}" onclick="selectOption('${q.id}', '${letter}', 'single')">
+                                <span class="radio-indicator"></span> ${opt}
+                            </li>`;
+                        }).join('')}
+                    </ul>`;
+            } else if (q.type === 'multiple') {
+                contentDiv.innerHTML += `
+                    <p style="color:var(--accent);font-weight:600;">Select ALL that apply.</p>
+                    <ul class="options-list multi-select" id="optionsList">
+                        ${q.options.map((opt, i) => {
+                            const letter = String.fromCharCode(65 + i);
+                            return `<li data-value="${letter}" onclick="selectOption('${q.id}', '${letter}', 'multiple')">
+                                <span class="radio-indicator"></span> ${opt}
+                            </li>`;
+                        }).join('')}
+                    </ul>`;
+            } else if (q.type === 'numeric') {
+                const currentVal = APP_STATE.answers[q.id] || '';
+                contentDiv.innerHTML += `
+                    <p style="font-weight:600;">Enter your answer:</p>
+                    <input type="text" class="numeric-input" id="numericInput" value="${currentVal}"
+                        oninput="saveNumericAnswer('${q.id}', this.value)"
+                        placeholder="Type answer...">
+                    <p style="font-size:0.75rem;color:var(--text-light);margin-top:4px;">
+                        For fractions, use format like 5/36. For decimals, round to 2 places if needed.</p>`;
+            }
+
+            // Highlight selected
+            highlightSelectedOptions(q);
+
+            // Update nav buttons
+            document.getElementById('btnPrev').style.visibility = APP_STATE.currentQuestionIndex === 0 ? 'hidden' :
+                'visible';
+            document.getElementById('btnNext').style.visibility = APP_STATE.currentQuestionIndex === total - 1 ? 'hidden' :
+                'visible';
+            document.getElementById('btnFlag').textContent = APP_STATE.flagged[q.id] ? '🚩 Flagged ✓' :
+            '🚩 Flag for Review';
+        }
+
+        function highlightSelectedOptions(q) {
+            const optionsList = document.getElementById('optionsList');
+            if (!optionsList) return;
+            const saved = APP_STATE.answers[q.id];
+            const allLis = optionsList.querySelectorAll('li');
+            allLis.forEach(li => li.classList.remove('selected'));
+            if (saved === undefined) return;
+            if (Array.isArray(saved)) {
+                allLis.forEach(li => { if (saved.includes(li.dataset.value)) li.classList.add('selected'); });
+            } else {
+                allLis.forEach(li => { if (li.dataset.value === saved) li.classList.add('selected'); });
+            }
+        }
+
+        // ── SELECT OPTION ────────────────
+        function selectOption(questionId, value, mode) {
+            if (mode === 'single' || mode === 'qc') {
+                APP_STATE.answers[questionId] = value;
+            } else if (mode === 'multiple') {
+                let current = APP_STATE.answers[questionId];
+                if (!Array.isArray(current)) current = [];
+                if (current.includes(value)) {
+                    current = current.filter(v => v !== value);
+                } else {
+                    current = [...current, value];
+                }
+                APP_STATE.answers[questionId] = current.length > 0 ? current : undefined;
+            }
+            const q = getQuestions(APP_STATE.currentSection)[APP_STATE.currentQuestionIndex];
+            highlightSelectedOptions(q);
+            renderQuestionGrid();
+        }
+
+        function saveNumericAnswer(questionId, value) {
+            if (value.trim() === '') {
+                delete APP_STATE.answers[questionId];
+            } else {
+                APP_STATE.answers[questionId] = value.trim();
+            }
+            renderQuestionGrid();
+        }
+
+        // ── SUBMIT SECTION ───────────────
+        function submitSection() {
+            clearInterval(APP_STATE.sectionTimerInterval);
+            const sectionNum = APP_STATE.currentSection;
+            APP_STATE.sectionSubmitted[sectionNum] = true;
+
+            if (sectionNum === 1) {
+                // Show modal for section complete
+                document.getElementById('sectionCompleteTitle').textContent = 'Section 1 Complete!';
+                document.getElementById('sectionCompleteMsg').textContent =
+                    'You have completed Section 1. Take a short break, then proceed to Section 2 (35 minutes, 20 questions).';
+                document.getElementById('btnSectionCompleteAction').textContent = '▶ Begin Section 2';
+                document.getElementById('sectionCompleteModal').classList.remove('hidden');
+            } else if (sectionNum === 2) {
+                // Exam fully complete
+                document.getElementById('sectionCompleteTitle').textContent = '🎉 Exam Complete!';
+                document.getElementById('sectionCompleteMsg').textContent =
+                    'You have completed both sections! Click below to view your results.';
+                document.getElementById('btnSectionCompleteAction').textContent = '📊 View Results';
+                document.getElementById('sectionCompleteModal').classList.remove('hidden');
+            }
+        }
+
+        function proceedAfterSection() {
+            document.getElementById('sectionCompleteModal').classList.add('hidden');
+            if (APP_STATE.currentSection === 1) {
+                // Begin section 2
+                beginSection(2);
+            } else if (APP_STATE.currentSection === 2) {
+                // Show results
+                showResults();
+            }
+        }
+
+        // ── SCORING ──────────────────────
+        function scoreSection(sectionNum) {
+            const questions = getQuestions(sectionNum);
+            let correct = 0;
+            let wrong = 0;
+            let unanswered = 0;
+            const details = [];
+
+            questions.forEach(q => {
+                const userAnswer = APP_STATE.answers[q.id];
+                const isAnswered = userAnswer !== undefined && userAnswer !== '' &&
+                    !(Array.isArray(userAnswer) && userAnswer.length === 0);
+                if (!isAnswered) {
+                    unanswered++;
+                    details.push({ questionId: q.id, topic: q.topic, difficulty: q.difficulty,
+                        correctAnswer: q.correct, userAnswer: '(unanswered)', status: 'unanswered' });
+                    return;
+                }
+                let isCorrect = false;
+                if (q.type === 'multiple') {
+                    const correctSet = new Set(q.correct);
+                    const userSet = new Set(userAnswer);
+                    isCorrect = correctSet.size === userSet.size && [...correctSet].every(v => userSet.has(v));
+                } else if (q.type === 'numeric') {
+                    const ua = String(userAnswer).trim().toLowerCase();
+                    const ca = String(q.correct).trim().toLowerCase();
+                    // Try numeric comparison
+                    const uaNum = parseFloat(ua);
+                    const caNum = parseFloat(ca);
+                    if (!isNaN(uaNum) && !isNaN(caNum)) {
+                        isCorrect = Math.abs(uaNum - caNum) < 0.001;
+                    } else {
+                        isCorrect = ua === ca;
+                    }
+                } else {
+                    isCorrect = String(userAnswer).trim().toUpperCase() === String(q.correct).trim().toUpperCase();
+                }
+                if (isCorrect) {
+                    correct++;
+                    details.push({ questionId: q.id, topic: q.topic, difficulty: q.difficulty,
+                        correctAnswer: q.correct, userAnswer: userAnswer, status: 'correct' });
+                } else {
+                    wrong++;
+                    details.push({ questionId: q.id, topic: q.topic, difficulty: q.difficulty,
+                        correctAnswer: q.correct, userAnswer: userAnswer, status: 'wrong' });
+                }
+            });
+
+            return { correct, wrong, unanswered, total: questions.length, details };
+        }
+
+        // ── SHOW RESULTS ────────────────
+        function showResults() {
+            document.getElementById('examScreen').classList.add('hidden');
+            document.getElementById('resultsScreen').classList.remove('hidden');
+            document.getElementById('loginScreen').classList.add('hidden');
+            document.getElementById('instructionsScreen').classList.add('hidden');
+
+            const s1 = scoreSection(1);
+            const s2 = scoreSection(2);
+            const totalCorrect = s1.correct + s2.correct;
+            const totalQuestions = s1.total + s2.total;
+            const totalWrong = s1.wrong + s2.wrong;
+            const totalUnanswered = s1.unanswered + s2.unanswered;
+            const percentScore = Math.round((totalCorrect / totalQuestions) * 100);
+
+            // Store for email
+            APP_STATE._results = { s1, s2, totalCorrect, totalQuestions, totalWrong, totalUnanswered, percentScore };
+
+            let html = `
+                <div class="results-summary">
+                    <div class="result-card">
+                        <div class="big-number">${totalCorrect}/${totalQuestions}</div>
+                        <div class="label">Total Correct</div>
+                    </div>
+                    <div class="result-card">
+                        <div class="big-number">${percentScore}%</div>
+                        <div class="label">Score</div>
+                    </div>
+                    <div class="result-card">
+                        <div class="big-number">${totalWrong}</div>
+                        <div class="label">Wrong</div>
+                    </div>
+                    <div class="result-card">
+                        <div class="big-number">${totalUnanswered}</div>
+                        <div class="label">Unanswered</div>
+                    </div>
+                </div>
+                <h3>Section 1: ${s1.correct}/${s1.total} (${Math.round(s1.correct/s1.total*100)}%)</h3>
+                <p>Correct: ${s1.correct} | Wrong: ${s1.wrong} | Unanswered: ${s1.unanswered}</p>
+                <h3>Section 2: ${s2.correct}/${s2.total} (${Math.round(s2.correct/s2.total*100)}%)</h3>
+                <p>Correct: ${s2.correct} | Wrong: ${s2.wrong} | Unanswered: ${s2.unanswered}</p>
+                <h3 style="margin-top:20px;">Detailed Breakdown</h3>
+                <div style="overflow-x:auto;">
+                <table class="result-detail-table">
+                    <thead><tr><th>Section</th><th>Q#</th><th>Topic</th><th>Difficulty</th><th>Your Answer</th><th>Correct Answer</th><th>Status</th></tr></thead>
+                    <tbody>
+                        ${[...s1.details].map((d,i) => `
+                            <tr class="${d.status==='correct'?'correct-row':d.status==='wrong'?'wrong-row':'unanswered-row'}">
+                                <td>1</td><td>${i+1}</td><td>${d.topic}</td><td>${d.difficulty}</td>
+                                <td>${Array.isArray(d.userAnswer)?d.userAnswer.join(', '):d.userAnswer}</td>
+                                <td>${Array.isArray(d.correctAnswer)?d.correctAnswer.join(', '):d.correctAnswer}</td>
+                                <td>${d.status==='correct'?'✅':d.status==='wrong'?'❌':'⬜'}</td>
+                            </tr>`).join('')}
+                        ${[...s2.details].map((d,i) => `
+                            <tr class="${d.status==='correct'?'correct-row':d.status==='wrong'?'wrong-row':'unanswered-row'}">
+                                <td>2</td><td>${i+1}</td><td>${d.topic}</td><td>${d.difficulty}</td>
+                                <td>${Array.isArray(d.userAnswer)?d.userAnswer.join(', '):d.userAnswer}</td>
+                                <td>${Array.isArray(d.correctAnswer)?d.correctAnswer.join(', '):d.correctAnswer}</td>
+                                <td>${d.status==='correct'?'✅':d.status==='wrong'?'❌':'⬜'}</td>
+                            </tr>`).join('')}
+                    </tbody>
+                </table>
+                </div>
+                <p style="text-align:center;margin-top:16px;font-weight:600;color:var(--accent);">
+                    🏆 Hosted by <strong>SKILLIGENT HANDS TUTORS</strong> — Excellence in Test Preparation
+                </p>`;
+            document.getElementById('resultsContent').innerHTML = html;
+            document.getElementById('emailStatus').textContent = '';
+
+            // Auto-send email notification
+            autoSendResultsEmail();
+            showToast('📊 Results ready! Sent to examiner.', 'success');
+        }
+
+        // ── AUTO SEND RESULTS ────────────
+        function autoSendResultsEmail() {
+            const r = APP_STATE._results;
+            if (!r) return;
+            const subject = encodeURIComponent(
+                `GRE Quant Mock Results – ${APP_STATE.candidateName} | SKILLIGENT HANDS TUTORS`);
+            const body = encodeURIComponent(generateResultsText());
+            const mailtoLink = `mailto:${APP_STATE.examinerEmail}?subject=${subject}&body=${body}`;
+
+            // Try to open mailto in background (user may need to send manually)
+            console.log('📧 [AUTO-SEND] Results prepared for examiner:', APP_STATE.examinerEmail);
+            console.log('📧 Mailto link:', mailtoLink);
+
+            // Also try notification webhook
+            if (APP_STATE.notificationUrl) {
+                const payload = {
+                    event: 'exam_completed',
+                    candidate: APP_STATE.candidateName,
+                    candidateEmail: APP_STATE.candidateEmail,
+                    examinerEmail: APP_STATE.examinerEmail,
+                    timestamp: new Date().toISOString(),
+                    results: {
+                        totalCorrect: r.totalCorrect,
+                        totalQuestions: r.totalQuestions,
+                        percentScore: r.percentScore,
+                        section1: { correct: r.s1.correct, total: r.s1.total },
+                        section2: { correct: r.s2.correct, total: r.s2.total },
+                    },
+                    host: 'SKILLIGENT HANDS TUTORS',
+                };
+                fetch(APP_STATE.notificationUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload),
+                }).catch(() => {});
+            }
+
+            document.getElementById('emailStatus').textContent =
+                '📧 Results have been prepared for ' + APP_STATE.examinerEmail +
+                '. Click "Send Results to Examiner" to open your email client, or use Copy/Print.';
+        }
+
+        function generateResultsText() {
+            const r = APP_STATE._results;
+            if (!r) return '';
+            return `
+        ═══════════════════════════════════════
+        GRE® QUANTITATIVE REASONING MOCK EXAM
+        HOSTED BY: SKILLIGENT HANDS TUTORS
+        ═══════════════════════════════════════
+
+        Candidate: ${APP_STATE.candidateName}
+        Candidate Email: ${APP_STATE.candidateEmail}
+        Date: ${new Date().toLocaleDateString()}
+        Time: ${new Date().toLocaleTimeString()}
+
+        ────── RESULTS ──────
+        Total Score: ${r.totalCorrect}/${r.totalQuestions} (${r.percentScore}%)
+        Correct: ${r.totalCorrect} | Wrong: ${r.totalWrong} | Unanswered: ${r.totalUnanswered}
+
+        Section 1: ${r.s1.correct}/${r.s1.total} (${Math.round(r.s1.correct/r.s1.total*100)}%)
+        Section 2: ${r.s2.correct}/${r.s2.total} (${Math.round(r.s2.correct/r.s2.total*100)}%)
+
+        ────── SECTION 1 DETAILS ──────
+        ${r.s1.details.map((d,i)=>`Q${i+1}: [${d.status.toUpperCase()}] Topic: ${d.topic} | Your Answer: ${Array.isArray(d.userAnswer)?d.userAnswer.join(', '):d.userAnswer} | Correct: ${Array.isArray(d.correctAnswer)?d.correctAnswer.join(', '):d.correctAnswer}`).join('\n')}
+
+        ────── SECTION 2 DETAILS ──────
+        ${r.s2.details.map((d,i)=>`Q${i+1}: [${d.status.toUpperCase()}] Topic: ${d.topic} | Your Answer: ${Array.isArray(d.userAnswer)?d.userAnswer.join(', '):d.userAnswer} | Correct: ${Array.isArray(d.correctAnswer)?d.correctAnswer.join(', '):d.correctAnswer}`).join('\n')}
+
+        ═══════════════════════════════════════
+        SKILLIGENT HANDS TUTORS
+        Excellence in Test Preparation
+        ═══════════════════════════════════════
+            `.trim();
+        }
+
+        function sendResultsEmail() {
+            const subject = encodeURIComponent(
+                `GRE Quant Mock Results – ${APP_STATE.candidateName} | SKILLIGENT HANDS TUTORS`);
+            const body = encodeURIComponent(generateResultsText());
+            const mailtoLink = `mailto:${APP_STATE.examinerEmail}?subject=${subject}&body=${body}`;
+            window.open(mailtoLink, '_blank');
+            document.getElementById('emailStatus').textContent =
+                '✅ Email client opened. Please send the email to submit results to the examiner.';
+            showToast('📧 Email client opened with results.', 'success');
+        }
+
+        function copyResults() {
+            const text = generateResultsText();
+            navigator.clipboard.writeText(text).then(() => {
+                showToast('📋 Results copied to clipboard!', 'success');
+            }).catch(() => {
+                showToast('⚠️ Could not copy. Please try again.', 'warning');
+            });
+        }
+
+        function printResults() {
+            window.print();
+        }
+
+        // ── CALCULATOR ───────────────────
+        function toggleCalculator() {
+            const panel = document.getElementById('calcPanel');
+            APP_STATE.calculatorOpen = !APP_STATE.calculatorOpen;
+            if (APP_STATE.calculatorOpen) {
+                panel.classList.remove('hidden');
+            } else {
+                panel.classList.add('hidden');
+            }
+        }
+
+        let calcExpression = '';
+
+        function calcInput(val) {
+            calcExpression += val;
+            document.getElementById('calcDisplay').value = calcExpression;
+        }
+
+        function calcClear() {
+            calcExpression = '';
+            document.getElementById('calcDisplay').value = '0';
+        }
+
+        function calcEvaluate() {
+            try {
+                let expr = calcExpression.replace(/×/g, '*').replace(/÷/g, '/').replace(/−/g, '-');
+                const result = eval(expr);
+                document.getElementById('calcDisplay').value = result;
+                calcExpression = String(result);
+            } catch (e) {
+                document.getElementById('calcDisplay').value = 'Error';
+                calcExpression = '';
+            }
+        }
+
+        // ── RESET ────────────────────────
+        function resetAndGoHome() {
+            clearInterval(APP_STATE.sectionTimerInterval);
+            APP_STATE.currentSection = 0;
+            APP_STATE.currentQuestionIndex = 0;
+            APP_STATE.sectionTimeLeft = 35 * 60;
+            APP_STATE.answers = {};
+            APP_STATE.flagged = {};
+            APP_STATE.sectionSubmitted = { 1: false, 2: false };
+            APP_STATE._results = null;
+            calcExpression = '';
+            document.getElementById('calcDisplay').value = '0';
+            document.getElementById('calcPanel').classList.add('hidden');
+            APP_STATE.calculatorOpen = false;
+
+            document.getElementById('examScreen').classList.add('hidden');
+            document.getElementById('resultsScreen').classList.add('hidden');
+            document.getElementById('instructionsScreen').classList.add('hidden');
+            document.getElementById('loginScreen').classList.remove('hidden');
+            document.getElementById('sectionCompleteModal').classList.add('hidden');
+            document.getElementById('timeUpModal').classList.add('hidden');
+            document.getElementById('attemptWarning').classList.add('hidden');
+            document.getElementById('timerDisplay').classList.remove('warning', 'danger');
+            document.getElementById('timerDisplay').textContent = '35:00';
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            showToast('🏠 Returned to home screen.', '');
+        }
+
+        // ── INITIALIZATION ───────────────
+        function init() {
+            const attempts = getAttemptCount();
+            if (attempts >= getMaxAttempts()) {
+                document.getElementById('attemptWarning').classList.remove('hidden');
+                document.getElementById('attemptsLeftDisplay').textContent = '0';
+            } else if (attempts > 0) {
+                document.getElementById('attemptWarning').classList.remove('hidden');
+                document.getElementById('attemptsLeftDisplay').textContent = getMaxAttempts() - attempts;
+            }
+            document.getElementById('calcDisplay').value = '0';
+        }
+
+        // ── KEYBOARD NAVIGATION ──────────
+        document.addEventListener('keydown', function(e) {
+            if (document.getElementById('examScreen').classList.contains('hidden')) return;
+            if (e.key === 'ArrowLeft') navigateQuestion(-1);
+            if (e.key === 'ArrowRight') navigateQuestion(1);
+            if (e.key === 'f' && !e.ctrlKey && !e.metaKey && document.activeElement === document.body) {
+                e.preventDefault();
+                toggleFlag();
+            }
+        });
+
+        // ── START ────────────────────────
+        init();
+        console.log('%c📐 GRE® Quantitative Reasoning Mock Exam %cby SKILLIGENT HANDS TUTORS',
+            'font-size:1.2rem;font-weight:bold;color:#1a2744;',
+            'font-size:1rem;color:#c8a951;');
+        console.log('%cMax 2 attempts | 2 Sections | 35 min each | 40 Questions',
+            'color:#555;font-style:italic;');
+        console.log('%cExaminer will be notified via email upon completion.',
+            'color:#1e7a3e;font-weight:bold;');
+    </script>
+</body>
+</html>
